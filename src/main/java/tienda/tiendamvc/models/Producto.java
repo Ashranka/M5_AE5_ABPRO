@@ -1,4 +1,4 @@
-package tienda.tiendamvc;
+package tienda.tiendamvc.models;
 
 public class Producto {
     private int id;
